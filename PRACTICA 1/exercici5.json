@@ -1,0 +1,54 @@
+{
+    "enquestes": [
+        {
+            "id": 1,
+            "titol": "El internado",
+            "activa": true,
+            "preguntes": [
+                {
+                    "ordre": 1,
+                    "text": "Quin era el veritable nom d'en Fermin de Pablo, el cuiner de l'internat?",
+                    "tipus": "opcio_multiple",
+                    "opcions": [
+                        "Eugenio Alfonso",
+                        "Roque Sánchez",
+                        "Carlos Almansa",
+                        "Hugo Alonso"  
+                    ]
+                },
+                 {
+                    "ordre": 2,
+                    "text": "Qui eren realment els gnoms que la petita Paula deia veure al bosc? ",
+                    "tipus": "text_lliure"
+                    
+                }
+            ]
+
+        },
+        {
+            "id": 2,
+            "titol": "Sherlock",
+            "activa": true,
+            "preguntes": [
+                {
+                    "ordre": 1,
+                    "text": "Quina és la famosa adreça de Londres on viuen Sherlock Holmes i el doctor John Watson?",
+                    "tipus": "opcio_multiple",
+                    "opcions": [
+                        "10 Downing Street",
+                        "221B Baker Street",
+                        "42 Wallaby Way"
+                    ]
+                },
+                 {
+                    "ordre": 2,
+                    "text": "Quin instrument musical toca Sherlock quan necessita desconnectar o reflexionar?",
+                    "tipus": "text_lliure"
+                    
+                }
+            ]
+
+        }
+    
+    ]
+}
