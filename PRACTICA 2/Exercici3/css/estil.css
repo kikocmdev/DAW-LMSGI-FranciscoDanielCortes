@@ -1,0 +1,116 @@
+/* Estil general de la pàgina */
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F5F0E6;
+    color: #333333;
+    margin: 0;
+}
+
+/* Capçalera */
+
+header {
+    background-color: #5C4033;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menú de navegació */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #B88646;
+}
+
+/* Contingut principal */
+
+main {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: #5C4033;
+}
+
+/* Cita de la UNESCO */
+
+blockquote {
+    background-color: #E8DCC8;
+    border-left: 4px solid #B88646;
+    padding: 15px;
+    font-style: italic;
+}
+
+/* Taula de béns culturals */
+
+table {
+    width: 100%;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+th {
+    background-color: #5C4033;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+tfoot {
+    background-color: #E8DCC8;
+    font-weight: bold;
+}
+
+/* Imatges */
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+}
+
+/* Enllaços del contingut */
+
+main a {
+    color: #5C4033;
+}
+
+main a:hover {
+    color: #B88646;
+}
+
+/* Peu de pàgina */
+
+footer {
+    background-color: #5C4033;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
